@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown vizualizer</title>
+    <link rel="stylesheet" href="/scss/main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/themes/prism.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.28.0/prism.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+   <main>
+     <div id="editor-wrapper">
+      <div class="editor-container" id="editor-area">
+        <header id="editor-header">
+            <nav id="editor-nav">
+                <h3 class="nav-title">Editor</h3>
+                <button class="maximize-minimize" id="editor-btn"><i class="fa fa-arrows-alt" id="first-icon"></i></button>
+            </nav>
+        </header>
+        <textarea name="code-editor" id="editor"></textarea>
+      </div>
+     </div> 
+
+    <div id="preview-wrapper">
+      <div class="container" id="preview-container">
+         <header id="preview-header">
+            <nav id="preview-nav">
+                <h3 class="nav-title">Vizualizer</h3>
+                <button class="maximize-minimize" id="preview-btn"><i class="fa fa-arrows-alt" id="second-icon"></i></button>
+            </nav>
+        </header>
+        <div id="preview"></div>
+       </div>
+    </div>   
+   </main>
+<script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>

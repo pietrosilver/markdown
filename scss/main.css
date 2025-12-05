@@ -1,0 +1,262 @@
+#preview, .container, main {
+  display: flex;
+  justify-content: center;
+}
+
+#preview, .container, main {
+  flex-direction: column;
+}
+
+main {
+  width: 100dvw;
+}
+
+#preview-nav, #editor-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+body {
+  background-color: #B284BE;
+}
+
+main {
+  height: auto;
+  gap: 5em;
+}
+
+.editor-container {
+  min-height: 40dvh;
+  width: 40dvw;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid white;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 1px 1px 15px 0.3em black;
+  background: grey;
+}
+
+#editor-header {
+  width: 100%;
+  background: #311432;
+  border: 1px solid white;
+  border-radius: 20px 20px 0 0;
+  height: auto;
+  box-shadow: 1px 1px 10px 0.1em black;
+}
+
+#editor-nav {
+  height: inherit;
+}
+
+.maximize-minimize {
+  border: none;
+  background: transparent;
+  padding-right: 2em;
+}
+
+i {
+  color: white;
+}
+
+i:hover {
+  color: grey;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+.full-view {
+  height: 100dvh;
+}
+
+.preview-full {
+  height: 100em;
+}
+
+.nav-title {
+  font-family: tahoma;
+  padding-left: 1em;
+  color: white;
+}
+
+#editor {
+  max-height: 100dvh;
+  min-height: 30dvh;
+  width: 99%;
+  height: inherit;
+  margin: 0px auto;
+  background: gray;
+  color: white;
+  font-family: tahoma;
+  border: 1px solid white;
+  resize: vertical;
+}
+
+#editor::-webkit-scrollbar {
+  background: inherit;
+  width: 11px;
+}
+
+#editor::-webkit-scrollbar-button {
+  background: none;
+}
+
+#editor::-webkit-scrollbar-thumb {
+  background: #311432;
+  border-radius: 20px;
+  border: 1px solid white;
+}
+
+#editor::-webkit-scrollbar-corner {
+  background: inherit;
+}
+
+.container {
+  min-height: 50dvh;
+  width: 70dvw;
+  height: auto;
+  background-color: #86608E;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  border: 2px solid white;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 1px 1px 15px 0.3em black;
+}
+
+#preview-header {
+  width: 100%;
+  background: #311432;
+  border-bottom: 1px solid white;
+  height: auto;
+  box-shadow: 1px 1px 10px 0.1em black;
+  border-radius: 20px 20px 0 0;
+}
+
+#preview {
+  min-height: inherit;
+  flex-wrap: wrap;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  padding-left: 2em;
+  background: #86608E;
+  height: inherit;
+  color: white;
+  font-family: sans-serif;
+}
+
+#editor-wrapper {
+  display: flex;
+  justify-content: center;
+  background: inherit;
+  width: 100dvw;
+  height: auto;
+}
+
+#preview-wrapper {
+  display: flex;
+  justify-content: center;
+  background: inherit;
+  width: 100dvw;
+  height: auto;
+}
+
+hr {
+  width: 80%;
+  margin-left: 0;
+  background: white;
+}
+
+blockquote {
+  border-left: 3px solid white;
+  background: grey;
+  color: white;
+  padding-left: 1em;
+}
+
+pre {
+  background-color: grey;
+  width: 85%;
+}
+
+img {
+  width: 80%;
+  height: 80%;
+}
+
+table {
+  border: 1px solid black;
+}
+
+/* Media query pra celulares */
+@media (max-width: 576px) {
+  .editor-container {
+    width: 60dvw;
+  }
+  #editor {
+    width: 98%;
+    min-height: 35dvh;
+  }
+  .container {
+    width: 85dvw;
+  }
+  .maximize-minimize {
+    padding-right: 1.5em;
+  }
+  #preview {
+    width: 95%;
+    padding-left: 1em;
+  }
+  pre {
+    width: 85%;
+  }
+  hr {
+    width: 90%;
+  }
+  img {
+    width: 90%;
+    height: 90%;
+  }
+}
+/* Media query para tablets ou dispositivos acima de 768px*/
+@media (min-width: 768px) and (max-width: 1024px) {
+  .editor-container {
+    width: 50dvw;
+  }
+  #editor {
+    min-height: 35dvh;
+  }
+  #preview {
+    padding-left: 1em;
+  }
+  pre {
+    width: 90%;
+  }
+  hr {
+    width: 90%;
+  }
+  img {
+    width: 90%;
+    height: 90%;
+  }
+}
+/*Media query pra alguns tablets ou dispositivos deitados acima de 1100px*/
+@media (orientation: landscape) and (min-width: 1100px) {
+  #editor {
+    min-height: 35dvh;
+  }
+  hr {
+    width: 90%;
+  }
+  pre {
+    width: 90%;
+  }
+  img {
+    width: 90%;
+    height: 90%;
+  }
+}/*# sourceMappingURL=main.css.map */
